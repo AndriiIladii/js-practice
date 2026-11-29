@@ -12,6 +12,6 @@ function sumRange(from, to) {
   return sum;
 }
 
-console.log(sumRange(5, 10));
-console.log(sumRange(10, 5));
-console.log(sumRange(3, 3));
+sumRange(5, 10);
+sumRange(10, 5);
+sumRange(3, 3);
