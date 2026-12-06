@@ -7,7 +7,7 @@ const user = { name: "Ann" };
 user.name = "Bob";
 console.log(user.name);
 
-// user = {} Because it's an asigment to a constant variable
+// user = {} Because it's an assignment to a constant variable
 
 function parsePrice(price) {
   let priceToNumber = Number(price);
@@ -17,7 +17,7 @@ function parsePrice(price) {
     return null;
   }
 
-  console.log(priceToNumber);
+  return priceToNumber;
 }
 
 parsePrice("hello");
