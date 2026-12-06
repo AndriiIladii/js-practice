@@ -7,18 +7,18 @@ const user = { name: "Ann" };
 user.name = "Bob";
 console.log(user.name);
 
-// user = {} Because it's an asigment to a constant variable
+// user = {} Because it's an assignment to a constant variable
 
 function parsePrice(price) {
-  let priceToNumber = Number(price);
+  const priceToNumber = Number(price);
 
   if (Number.isNaN(priceToNumber)) {
     console.log("Введите число");
     return null;
   }
 
-  console.log(priceToNumber);
+  return priceToNumber;
 }
 
-parsePrice("hello");
-parsePrice("42");
+console.log(parsePrice("42"));
+console.log(parsePrice("Hello"));
