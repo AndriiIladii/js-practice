@@ -458,9 +458,7 @@ function getNumberValue(number) {
  * '5'      => false
  */
 function isNumber(number) {
-  if (typeof number === 'number' && Number.isFinite(number)) return true;
-
-  return false;
+  return Number.isFinite(number);
 }
 
 /**
